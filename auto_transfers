@@ -1,0 +1,29 @@
+
+@echo off
+set "source=U:\SECRETARY\CAMP SERVICES\GALAXY\VISITOR"
+set "destination=Y:\SECRETARY\SCANNED FILES\ACCOMMODATION AND VISITORS\VISITORS\ALL"
+robocopy "%source%" "%destination%" *.pdf /mov
+
+
+
+set "source=D:\Scan bizhub 363"
+set "destination=Y:\SECRETARY\SCANNED FILES\BL OUT\2025"
+set "file=BL OUT*"
+robocopy "%source%" "%destination%" "%file%" /mov
+
+set "source=D:\Scan bizhub 363"
+set "destination=Y:\SECRETARY\SCANNED FILES\BL IN\2025\PIPE V40"
+set "file=*PIPE V40*"
+robocopy "%source%" "%destination%" "%file%" /mov
+
+
+
+set "source=D:\Scan bizhub 363"
+set "destination=D:\SCANNED FILES\FMR\AT\2025"
+set "file=*FMR AT*"
+robocopy "%source%" "%destination%" "%file%" 
+
+set "source=D:\Scan bizhub 363"
+set "destination=D:\SCANNED FILES\FMR\SECURITY\2025"
+set "file=*FMR SE*"
+robocopy "%source%" "%destination%" "%file%" 
